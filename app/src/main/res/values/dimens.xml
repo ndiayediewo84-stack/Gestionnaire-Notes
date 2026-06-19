@@ -1,0 +1,9 @@
+<resources>
+    <!--  Typographie définie dans le sujet de l'examen  -->
+    <dimen name="title_1">45sp</dimen>
+    <dimen name="title_2">40sp</dimen>
+    <dimen name="title_3">24sp</dimen>
+    <dimen name="title_4">16sp</dimen>
+    <dimen name="text_1">14sp</dimen>
+    <dimen name="text_2">12sp</dimen>
+</resources>

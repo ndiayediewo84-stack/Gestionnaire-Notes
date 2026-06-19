@@ -1,0 +1,8 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp">
+    <LinearLayout android:id="@+id/noteCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/shape_note_card" android:orientation="vertical" android:padding="16dp">
+        <TextView android:id="@+id/noteTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="32dp" android:ellipsize="end" android:maxLines="1" android:textColor="@color/white" android:textSize="@dimen/title_4" android:textStyle="bold"/>
+        <TextView android:id="@+id/noteDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:textColor="@color/white" android:textSize="@dimen/text_2"/>
+    </LinearLayout>
+    <!--  Badge favori (étoile sur fond noir)  -->
+    <ImageView android:id="@+id/favoriteBadge" android:layout_width="24dp" android:layout_height="24dp" android:layout_gravity="top|end" android:layout_margin="10dp" android:background="@drawable/bg_favorite_badge" android:padding="5dp" android:src="@drawable/ic_star" android:visibility="gone" android:contentDescription="@string/favorite_badge"/>
+</FrameLayout>

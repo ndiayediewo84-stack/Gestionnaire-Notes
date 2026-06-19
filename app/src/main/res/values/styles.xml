@@ -1,0 +1,7 @@
+<resources>
+    <!--  Style commun pour les pastilles de couleur (palette + formulaire)  -->
+    <style name="ColorCircle">
+        <item name="android:layout_width">32dp</item>
+        <item name="android:layout_height">32dp</item>
+    </style>
+</resources>

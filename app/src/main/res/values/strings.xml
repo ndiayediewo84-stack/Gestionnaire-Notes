@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Gestionnaire de Notes</string>
+    <!--  Écran principal  -->
+    <string name="search_hint">Rechercher</string>
+    <string name="favorites">Favoris</string>
+    <string name="empty_list">Aucune notes</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="notes_count">%d note(s)</string>
+    <string name="favorite_badge">Note favorite</string>
+    <!--  Formulaire de note  -->
+    <string name="create_note">Créer</string>
+    <string name="edit_note">Modifier</string>
+    <string name="title_hint">Titre</string>
+    <string name="content_hint">Contenu</string>
+    <string name="empty_note_error">Une note vide ne peut pas être enregistrée</string>
+    <!--  Favoris  -->
+    <string name="added_to_favorites">Ajoutée aux favoris</string>
+    <string name="removed_from_favorites">Retirée des favoris</string>
+    <!--  Suppression (bonus)  -->
+    <string name="delete_note_title">Supprimer la note</string>
+    <string name="delete_note_message">Voulez-vous vraiment supprimer cette note ?</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+</resources>

@@ -1,0 +1,23 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/white" android:padding="16dp" tools:context=".MainActivity">
+    <!--  Barre de recherche  -->
+    <EditText android:id="@+id/searchInput" android:layout_width="0dp" android:layout_height="48dp" android:layout_marginEnd="12dp" android:background="@drawable/bg_search_field" android:drawableStart="@drawable/ic_search" android:drawablePadding="8dp" android:hint="@string/search_hint" android:inputType="text" android:paddingStart="16dp" android:paddingEnd="16dp" android:textSize="@dimen/text_1" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toStartOf="@id/favoritesButton"/>
+    <!--  Bouton Favoris  -->
+    <TextView android:id="@+id/favoritesButton" android:layout_width="wrap_content" android:layout_height="0dp" android:background="@drawable/bg_filter_inactive" android:gravity="center" android:paddingStart="20dp" android:paddingEnd="20dp" android:text="@string/favorites" android:textColor="@color/black" android:textSize="@dimen/text_1" android:textStyle="bold" app:layout_constraintTop_toTopOf="@id/searchInput" app:layout_constraintBottom_toBottomOf="@id/searchInput" app:layout_constraintEnd_toEndOf="parent"/>
+    <!--  Compteur de notes (bonus)  -->
+    <TextView android:id="@+id/notesCountView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textColor="@color/gray" android:textSize="@dimen/text_2" app:layout_constraintTop_toBottomOf="@id/searchInput" app:layout_constraintStart_toStartOf="parent"/>
+    <!--  Liste des notes  -->
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/notesRecyclerView" android:layout_width="0dp" android:layout_height="0dp" android:layout_marginTop="8dp" android:clipToPadding="false" android:paddingBottom="96dp" app:layout_constraintTop_toBottomOf="@id/notesCountView" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+    <!--  Message affiché lorsque la liste est vide  -->
+    <TextView android:id="@+id/emptyView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/empty_list" android:textColor="@color/gray" android:textSize="@dimen/text_1" app:layout_constraintTop_toTopOf="@id/notesRecyclerView" app:layout_constraintBottom_toBottomOf="@id/notesRecyclerView" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+    <!--  Palette de couleurs affichée au clic sur le bouton flottant  -->
+    <LinearLayout android:id="@+id/colorPalette" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:background="@drawable/bg_color_palette" android:elevation="6dp" android:gravity="center_horizontal" android:orientation="vertical" android:padding="10dp" android:visibility="gone" app:layout_constraintBottom_toTopOf="@id/fabAdd" app:layout_constraintEnd_toEndOf="@id/fabAdd">
+        <View android:id="@+id/colorGreen" style="@style/ColorCircle" android:background="@drawable/shape_circle_green"/>
+        <View android:id="@+id/colorRed" style="@style/ColorCircle" android:layout_marginTop="10dp" android:background="@drawable/shape_circle_red"/>
+        <View android:id="@+id/colorBlue" style="@style/ColorCircle" android:layout_marginTop="10dp" android:background="@drawable/shape_circle_blue"/>
+        <View android:id="@+id/colorYellow" style="@style/ColorCircle" android:layout_marginTop="10dp" android:background="@drawable/shape_circle_yellow"/>
+        <View android:id="@+id/colorOrange" style="@style/ColorCircle" android:layout_marginTop="10dp" android:background="@drawable/shape_circle_orange"/>
+        <View android:id="@+id/colorGray" style="@style/ColorCircle" android:layout_marginTop="10dp" android:background="@drawable/shape_circle_gray"/>
+    </LinearLayout>
+    <!--  Bouton flottant d'ajout  -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@+id/fabAdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp" android:contentDescription="@string/add_note" android:src="@drawable/ic_add" app:backgroundTint="@color/black" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:tint="@color/white"/>
+</androidx.constraintlayout.widget.ConstraintLayout>
